@@ -1,1 +1,1 @@
-Welcome to the hdcns-composites wiki!
+Welcome to the HDCNS-Composites Wiki! This platform serves as a comprehensive resource for all information related to HDCNS composites, including their properties, applications, and advancements. Please explore the available sections to enhance your understanding and feel free to contribute to the knowledge base.
