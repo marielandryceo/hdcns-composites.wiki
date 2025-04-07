@@ -1,5 +1,3 @@
-# HDCNS Composites Wiki
-
 Welcome to the official Wiki for the Hemp-derived Carbon Nanosheets (HDCNS) Composites repository. This Wiki serves as a comprehensive guide to understanding the discovery, research, and applications of HDCNS integrated into various matrices for composite materials.
 
 ## Table of Contents
